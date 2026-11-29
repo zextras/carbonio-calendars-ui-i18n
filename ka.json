@@ -639,7 +639,9 @@
         "tag_applied": "ჭდე {{tag}} დაედო",
         "tag_removed": "ჭდე {{tag}} მოცილდა",
         "email_copied_to_clipboard": "ელფოსტა დაკოპირდა ბუფერში.",
-        "hex_color_copied": "თექვსმ. ფერი დაკოპირდა"
+        "hex_color_copied": "თექვსმ. ფერი დაკოპირდა",
+        "proposed_new_time_accepted": "თქვენ დაეთანხმეთ ახალ შეთავაზებულ დროს",
+        "proposed_new_time_declined": "თქვენ უარყავით ახალი შეთავაზებული დრო"
     },
     "success": "წარმატებულია",
     "timezones": "დროის სარტყლები",
