@@ -27,7 +27,8 @@
         "add_ics_from_url": "Ajouter un ICS depuis une URL",
         "edit_calendar": "Modifier le calendrier",
         "add_external_calendars": "Ajouter des calendriers externes",
-        "edit_name": "Éditer le nom du calendrier"
+        "edit_name": "Éditer le nom du calendrier",
+        "print": "Imprimer"
     },
     "add": "Ajouter",
     "administer": "Administrer",
@@ -410,9 +411,15 @@
         "show_more_sections": "Voir plus",
         "custom_color": "Couleur personnalisée ({{hex}})",
         "customize_color": "Couleur personnalisée",
-        "hex_color": "Couleur hexa",
-        "choose_color_caption": "Choisissez une couleur pour mieux reconnaître ce calendrier",
-        "choose_representative_name": "Choisir un nom représentatif"
+        "hex_color": "Code couleur",
+        "choose_color_caption": "Choisissez une couleur pour reconnaître plus facilement ce calendrier",
+        "choose_representative_name": "Choisissez un nom représentatif",
+        "choose": "Choisir",
+        "proposed_time_accepted": "Vous avez accepté la nouvelle date proposée.",
+        "proposed_time_declined": "Vous avez refusé la nouvelle date proposée.",
+        "timezone_device_msg": "Ces horaires suivent le fuseau horaire de votre appareil.",
+        "your_device_timezone_msg": "Fuseau horaire de votre appareil : {{timezone}}",
+        "when": "Quand"
     },
     "edit_share_properties": "Éditer les propriétés de partage",
     "find_calendar_shares": "Chercher les partages de calendrier",
@@ -520,7 +527,8 @@
         "event_series_data": "Série \"{{title}}\", {{date}}",
         "import_appointment_from_email": "Les rendez-vous contenus dans \"{{fileName}}\" seront importés dans le calendrier sélectionné.",
         "on_behalf_of": "de la part de <strong>{{owner}}</strong>",
-        "organizer_invited_you_on_behalf_of": "<text>{{organizer}} vous a invité à un évènement <bold>{{title}}</bold> de la part de <bold>{{owner}}</bold></text>"
+        "organizer_invited_you_on_behalf_of": "<text>{{organizer}} vous a invité à un évènement <bold>{{title}}</bold> de la part de <bold>{{owner}}</bold></text>",
+        "print_popup_blocked": "Autorisez les fenêtres pop-up pour ce site afin d'imprimer le rendez-vous"
     },
     "months": {
         "april": "Avril",
@@ -679,7 +687,10 @@
         "email_copied_to_clipboard": "Email copié dans le presse papier.",
         "forwardAppointment": {
             "success": "Le rendez-vous a été transféré"
-        }
+        },
+        "hex_color_copied": "Code couleur copié",
+        "proposed_new_time_accepted": "Vous avez accepté la nouvelle date proposée",
+        "proposed_new_time_declined": "Vous avez refusé la nouvelle date proposée"
     },
     "share_invite_resent": "Invitation à partager envoyée",
     "resend_mail_notification_about_this_share": "Envoyer une notification par email à propos de ce partage",
@@ -695,9 +706,9 @@
         },
         "options": {
             "share_calendar_role": {
-                "admin": "Éditeur (peut voir, modifier, ajouter, supprimer, mais ne peut pas accepter ou repartager des rendez-vous)                ",
-                "manager": "Gestionnaire (peut voir, modifier, ajouter, supprimer, accepter et repartager les rendez-vous)",
-                "viewer": "Visionneur (peut voir)",
+                "admin": "Gestionnaire (peut voir, modifier, ajouter, supprimer et partager)",
+                "manager": "Éditeur (peut voir, modifier, ajouter et supprimer)",
+                "viewer": "Lecteur (peut voir)",
                 "none": "Aucun"
             },
             "share_calendar_with": {
@@ -747,7 +758,8 @@
         "readonly_action": "Ce calendrier est en lecture seule",
         "participants": "Participants",
         "date_time": "Date et heure",
-        "message": "Message"
+        "message": "Message",
+        "copy_hex_color": "Copier le code couleur"
     },
     "type": "Type",
     "workflow": "Flux de travail",
