@@ -623,7 +623,9 @@
         "forwardAppointment": {
             "success": "Spotkanie zostało przekazane dalej"
         },
-        "hex_color_copied": "Kolor Hex został skopiowany"
+        "hex_color_copied": "Kolor Hex został skopiowany",
+        "proposed_new_time_accepted": "Zaakceptowałeś proponowany, nowy czas",
+        "proposed_new_time_declined": "Odrzuciłeś proponowany, nowy czas"
     },
     "timezone": {
         "brussels_copenhagen_madrid_paris ": "{{value}} Bruksela, Kopenhaga, Madryt, Paryż",
