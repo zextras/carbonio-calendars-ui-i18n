@@ -374,7 +374,14 @@
         "no_changes": "Niste še naredili nobenih sprememb",
         "duplicate_share": "Ta koledar ste že delili s tem uporabnikom",
         "duplicate_shares": "Ta koledar ste že delili z enim ali več uporabniki",
-        "reschedule_appointment": "Preložitev termina"
+        "reschedule_appointment": "Preložitev termina",
+        "choose_color_caption": "Izberite barvo za lažje prepoznavanje tega koledarja",
+        "choose_representative_name": "Izberite opisno ime",
+        "custom_color": "Barva po meri ({{hex}})",
+        "customize_color": "Prilagodi barvo",
+        "hex_color": "Hex koda barve",
+        "choose": "Izberite",
+        "close": "Zapri"
     },
     "cannot_edit_name": "Imena sistemskega koledarja ni mogoče urediti",
     "creation_timezone_tooltip": "Datum in čas v časovnem pasu ustvarjanja:",
@@ -666,15 +673,15 @@
         },
         "options": {
             "share_calendar_role": {
-                "admin": "Urejevalec (lahko vidi, ureja, dodaja in briše, vendar ne more sprejeti ali ponovno deliti sestankov)                ",
-                "manager": "Upravitelj (lahko vidi, ureja, dodaja, briše, sprejema in ponovno deli sestanke)",
+                "admin": "Skrbnik (lahko pregleduje, ureja, dodaja, briše in deli)",
+                "manager": "Upravitelj (lahko pregleduje, ureja, dodaja in briše)",
                 "none": "Brez",
-                "viewer": "Gledalec (lahko samo vidi)"
+                "viewer": "Bralec (lahko pregleduje)"
             },
             "share_calendar_with": {
                 "external_guests": "Zunanji gostje (samo ogled)",
                 "internal_users_groups": "Notranji uporabniki ali skupine",
-                "public": "Javno (samo ogled, geslo ni potrebno)"
+                "public": "Deli javno (samo ogled, geslo ni potrebno)"
             }
         },
         "placeholder": {
@@ -700,7 +707,8 @@
         "email_copied_to_clipboard": "E-pošta kopirana v odložišče.",
         "forwardAppointment": {
             "success": "Sestanek posredovan"
-        }
+        },
+        "hex_color_copied": "Hex koda barve je bila kopirana"
     },
     "mountpoint_error": "Skupne rabe ni bilo mogoče dodati v razdelek Skupni koledarji",
     "revoke_with_custom_message": "Prekliči dostop s pošiljanjem prilagojenega obvestila",
@@ -825,7 +833,8 @@
             "disabled": "Če želite ta dogodek premakniti v drug koledar, uporabite možnost \"Premakni\""
         },
         "copy_webcal_url": "Kopiraj URL WebCAL",
-        "copy_caldav_url": "Kopiraj URL CalDAV"
+        "copy_caldav_url": "Kopiraj URL CalDAV",
+        "copy_hex_color": "Kopiraj hex kodo barve"
     },
     "type": "Vrsta",
     "workflow": "Potek dela",
